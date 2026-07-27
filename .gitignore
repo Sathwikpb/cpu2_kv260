@@ -3,3 +3,9 @@ build/
 *.jou
 *.log
 *.str
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.gen/
+*.ip_user_files/
